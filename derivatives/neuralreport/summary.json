@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-17T14:58:35+00:00",
+  "generated_at": "2026-12-17T15:19:48+00:00",
   "dataset_id": "nm001799",
   "dataset_title": "Data from \"Effects of a brief mindfulness-meditation intervention on neural measures of response inhibition in cigarette smokers\", Plos One 2017",
   "modality": "eeg",
@@ -205,7 +205,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261217T145830Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261217T151943Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -223,30 +223,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "d124e85cf13513c7",
+      "cache_root": "540691b0034370af",
       "complete": true
     },
-    "generated_at": "2026-12-17T14:58:30+00:00",
-    "invocation_id": "e8e4691f81824082ae5a1d05fe3cfe00",
+    "generated_at": "2026-12-17T15:19:43+00:00",
+    "invocation_id": "092f6040be784860871165e41ce94784",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00036872923374176025,
-        "overview": 0.0010429918766021729,
-        "data_volume": 0.002650544047355652,
-        "study_overview": 0.31440864503383636,
-        "sensor3d": 0.00025500357151031494,
-        "events": 0.006064802408218384,
-        "evoked": 3.039836883544922e-06,
-        "decoding": 1.7434358596801758e-06,
-        "drop_grid": 1.7434358596801758e-06,
-        "encoding": 1.9073486328125e-06,
-        "connectivity": 1.996755599975586e-06,
-        "config": 0.005358189344406128,
-        "runtime": 0.00012163817882537842
+        "verdict": 0.0003182440996170044,
+        "overview": 0.0008922368288040161,
+        "data_volume": 0.0015081018209457397,
+        "study_overview": 0.5618058443069458,
+        "sensor3d": 0.0003457367420196533,
+        "events": 0.012271001935005188,
+        "evoked": 7.867813110351562e-06,
+        "decoding": 4.649162292480469e-06,
+        "drop_grid": 4.5299530029296875e-06,
+        "encoding": 4.172325134277344e-06,
+        "connectivity": 6.631016731262207e-06,
+        "config": 0.01347506046295166,
+        "runtime": 0.00030131638050079346
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -254,7 +254,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-17T14:58:30+00:00",
+      "recorded_at": "2026-12-17T15:19:43+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -262,19 +262,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 0.6817705780267715,
-      "accounted_s": 0.5757892429828644,
-      "overhead_s": 0.10598133504390717,
+      "total_s": 0.957407534122467,
+      "accounted_s": 0.852278009057045,
+      "overhead_s": 0.10512952506542206,
       "phases": {
-        "events loading (Study.run)": 0.16902226209640503,
-        "events url map": 0.01643170416355133,
-        "figures build": 0.0016495734453201294,
-        "verdict": 0.00018262863159179688,
-        "report + figures": 0.3885030746459961
+        "events loading (Study.run)": 0.15356124937534332,
+        "events url map": 0.01762208342552185,
+        "figures build": 0.001769915223121643,
+        "verdict": 0.00019794702529907227,
+        "report + figures": 0.6791268140077591
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T145830Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T151943Z_validation.single.html"
   },
   "failures": []
 }
