@@ -1,0 +1,66 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Andreu, Catherine Iris": {},
+    "Cosmelli, Diego": {},
+    "Slagter, Heleen": {},
+    "Franken, Ingmar": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.1044036",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001799",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001799",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data from \"Effects of a brief mindfulness-meditation intervention on neural measures of response inhibition in cigarette smokers\", Plos One 2017",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "4.16 GB (102 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw neurophysiological recordings from a study of a brief mindfulness-meditation intervention and its effects on neural measures of response inhibition in cigarette smokers. The dataset comprises 50 recording files totaling about 12.6 hours, originally published with a 2017 PLOS ONE article. It is a BIDS-formatted redistribution of a previously released public dataset.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "mindfulness meditation"
+    },
+    {
+      "term": "response inhibition"
+    },
+    {
+      "term": "smoking"
+    },
+    {
+      "term": "cigarette smokers"
+    }
+  ],
+  "source_hash": "0531351b4faa48e3a45552c394e72e55d06132f30e2a12d9d53d8d201c2280ba"
+}
