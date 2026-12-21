@@ -39,4 +39,4 @@ sub-001/ .. sub-050/
 derivatives/neuralreport/
 ```
 
-There are no `code/` or `sourcedata/` directories in this deposit.
+There are no custom conversion script directories (`code`) or archived `sourcedata` directories in this deposit.
