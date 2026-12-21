@@ -1,12 +1,40 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data from \"Effects of a brief mindfulness-meditation intervention on neural measures of response inhibition in cigarette smokers\", Plos One 2017",
+  "description": "Raw BIDS-formatted EEG dataset from 50 cigarette smokers performing a smoking-related Go/NoGo response inhibition task, collected to examine the effects of a brief mindfulness-meditation intervention on neural measures of response inhibition. Recordings were acquired with a BioSemi system at 512 Hz with 32 scalp EEG channels plus external physiological channels. Event files document Go/NoGo stimulus onsets and response markers.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Andreu, Catherine Iris": {},
+    "Andreu, Catherine Iris": {
+      "orcid": "0000-0003-2402-0252"
+    },
     "Cosmelli, Diego": {},
     "Slagter, Heleen": {},
     "Franken, Ingmar": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "mindfulness meditation"
+    },
+    {
+      "term": "response inhibition"
+    },
+    {
+      "term": "Go/NoGo task"
+    },
+    {
+      "term": "smoking"
+    },
+    {
+      "term": "Mindfulness",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D064866"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.1044036",
@@ -22,18 +50,20 @@
       "identifier": "https://nemar.org/dataset/nm001799",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0191661",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data from \"Effects of a brief mindfulness-meditation intervention on neural measures of response inhibition in cigarette smokers\", Plos One 2017",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "4.16 GB (102 files)"
+    "4.16 GB (153 files)"
   ],
   "formats": [
     ".eeg",
@@ -42,25 +72,9 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Raw neurophysiological recordings from a study of a brief mindfulness-meditation intervention and its effects on neural measures of response inhibition in cigarette smokers. The dataset comprises 50 recording files totaling about 12.6 hours, originally published with a 2017 PLOS ONE article. It is a BIDS-formatted redistribution of a previously released public dataset.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "mindfulness meditation"
-    },
-    {
-      "term": "response inhibition"
-    },
-    {
-      "term": "smoking"
-    },
-    {
-      "term": "cigarette smokers"
-    }
-  ],
-  "source_hash": "0531351b4faa48e3a45552c394e72e55d06132f30e2a12d9d53d8d201c2280ba"
+  "methods_description": "Continuous BrainVision EEG was recorded at 512 Hz with 32 scalp channels and 15 external/physiological channels plus a trigger channel. The Go/NoGo task had 2 blocks of 240 trials with smoking and neutral picture cues (about 24% NoGo, 76% Go), a 200 ms cue, a 1000 ms response window, and a 1000-1500 ms inter-trial interval. BioSemi Status triggers were extracted into BIDS events files.",
+  "source_hash": "3d999ebf090e86fbd38cfa295bf80b06eb53a1781f9bff07863750757fb3ebbd"
 }
