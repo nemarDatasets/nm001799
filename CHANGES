@@ -1,2 +1,9 @@
-1.0.0 2026-12-17
+1.0.1	2026-12-20
+  - Relabeled task-rest to task-gonogo across the 50 recordings and metadata to match the smoking-related Go/NoGo protocol.
+  - Extracted BioSemi Status trigger events into each *_events.tsv and task-gonogo_events.json.
+  - Set all sub-* scans.tsv acq_time values to n/a and removed recording dates from BrainVision markers.
+  - Cleaned participants.json to retain only the participant_id field.
+  - Replaced the prior ethics exemption text with the EthicsApprovals statement for protocol number 2015–7 and written informed consent.
+  - Added the official CC-BY-4.0 LICENSE, regenerated neuralreport, and updated README.md.
+1.0.0	2026-12-17
   - Initial BIDS conversion from 10.5281/zenodo.1044036.

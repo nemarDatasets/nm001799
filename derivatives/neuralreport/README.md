@@ -4,8 +4,9 @@ Automated signal quality and feasibility summary for `Data from "Effects of a br
 
 - **QC Status**: PASSED
 - **Modality**: EEG
+- **Task**: `task-gonogo`
 - **Tier**: light
-- **NeuralReport Mode**: route_study+validate_study
+- **NeuralReport Mode**: metadata_timeline_qc
 - **Subjects Analyzed**: 50
 - **Recordings Loaded**: 50 / 50
 - **Total Recording Duration**: 12.6192 hours

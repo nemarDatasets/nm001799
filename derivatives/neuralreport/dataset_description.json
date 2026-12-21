@@ -2,6 +2,7 @@
   "Name": "NeuralReport Quality Control & Feasibility Report",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
+  "Task": "task-gonogo",
   "GeneratedBy": [
     {
       "Name": "neuralreport",

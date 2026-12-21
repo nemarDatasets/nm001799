@@ -1,0 +1,52 @@
+{
+  "onset": {
+    "Description": "Event onset time relative to recording start.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Pulse duration in the BioSemi Status trigger channel.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Decoded event category derived from the BioSemi Status trigger channel.",
+    "Levels": {
+      "session_marker_start": "Boundary/recording start code 65786 in BioSemi Status channel",
+      "session_marker_init": "Task initialization code 250 in BioSemi Status channel",
+      "nogo_stim_block1": "Block 1 NoGo stimulus onset (240-trial block; 57 NoGo trials per block 1)",
+      "go_stim_block1": "Block 1 Go stimulus onset (240-trial block; 183 Go trials per block 1)",
+      "nogo_stim_block2": "Block 2 NoGo stimulus onset (240-trial block; 58 NoGo trials per block 2)",
+      "go_stim_block2": "Block 2 Go stimulus onset (240-trial block; 182 Go trials per block 2)",
+      "response_nogo_withhold_block1": "Block 1 NoGo correct withhold marker emitted at +1000 ms post-stimulus",
+      "response_nogo_commission_block1": "Block 1 NoGo false-alarm button press",
+      "response_go_omission_block1": "Block 1 Go omission miss marker emitted at +1000 ms post-stimulus",
+      "response_go_hit_block1": "Block 1 Go correct button press",
+      "response_nogo_withhold_block2": "Block 2 NoGo correct withhold marker emitted at +1000 ms post-stimulus",
+      "response_nogo_commission_block2": "Block 2 NoGo false-alarm button press",
+      "response_go_omission_block2": "Block 2 Go omission miss marker emitted at +1000 ms post-stimulus",
+      "response_go_hit_block2": "Block 2 Go correct button press"
+    }
+  },
+  "value": {
+    "Description": "Raw integer code recorded on the BioSemi Status trigger channel.",
+    "Levels": {
+      "65786": "Boundary/recording start code 65786 in BioSemi Status channel",
+      "250": "Task initialization code 250 in BioSemi Status channel",
+      "1": "Block 1 NoGo stimulus onset (240-trial block; 57 NoGo trials per block 1)",
+      "2": "Block 1 Go stimulus onset (240-trial block; 183 Go trials per block 1)",
+      "3": "Block 2 NoGo stimulus onset (240-trial block; 58 NoGo trials per block 2)",
+      "4": "Block 2 Go stimulus onset (240-trial block; 182 Go trials per block 2)",
+      "10": "Block 1 NoGo correct withhold marker emitted at +1000 ms post-stimulus",
+      "11": "Block 1 NoGo false-alarm button press",
+      "20": "Block 1 Go omission miss marker emitted at +1000 ms post-stimulus",
+      "21": "Block 1 Go correct button press",
+      "30": "Block 2 NoGo correct withhold marker emitted at +1000 ms post-stimulus",
+      "31": "Block 2 NoGo false-alarm button press",
+      "40": "Block 2 Go omission miss marker emitted at +1000 ms post-stimulus",
+      "41": "Block 2 Go correct button press"
+    }
+  },
+  "response_time": {
+    "Description": "Elapsed time from the immediately preceding Go/NoGo stimulus onset to the response/timeout trigger code.",
+    "Units": "s"
+  }
+}

@@ -1,13 +1,14 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-17T15:19:48+00:00",
+  "generated_at": "2026-12-21T00:05:56+00:00",
   "dataset_id": "nm001799",
   "dataset_title": "Data from \"Effects of a brief mindfulness-meditation intervention on neural measures of response inhibition in cigarette smokers\", Plos One 2017",
   "modality": "eeg",
+  "task": "task-gonogo",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",
-  "neuralreport_mode": "route_study+validate_study",
-  "route_note": "",
+  "neuralreport_mode": "metadata_timeline_qc",
+  "route_note": "routed stimulus extractor unavailable (SpacyEmbedding requires optional package 'spacy' (not installed in .venv-neuroai)); falling back to metadata+timeline QC",
   "n_subjects": 50,
   "n_recordings": 50,
   "n_recordings_discovered": 50,
@@ -38,9 +39,10 @@
     ],
     "modality": "fast_ep",
     "dataset": {
-      "n_events": 3,
+      "n_events": 2889,
       "event_types": [
-        "Eeg"
+        "Eeg",
+        "Stimulus"
       ]
     },
     "qc": {
@@ -205,76 +207,76 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261217T151943Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261221T000329Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
       "primary_kind": null,
       "spatial": null,
       "tier": "light",
-      "tier_description": "3 participants, SLURM, fast iteration",
+      "tier_description": "Light QC cohort (up to 3 subjects)",
       "tier_query": "subject_index < 3",
       "projection": null,
       "task_name": null
     },
     "cache_deps": {
       "top_level": [
-        "schema_version=3,section=connectivity,type=_RenderSectionStep,study={name=NemarBidsEeg,query=subject_index--3},neuro_extractor={...266-9f8dd478"
+        "schema_version=3,section=connectivity,type=_RenderSectionStep,study={name=NemarBidsEeg,query=subject_index--3},neuro_extractor={...187-00b9c7cc"
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "540691b0034370af",
+      "cache_root": "366d99831864ffa9",
       "complete": true
     },
-    "generated_at": "2026-12-17T15:19:43+00:00",
-    "invocation_id": "092f6040be784860871165e41ce94784",
+    "generated_at": "2026-12-21T00:03:29+00:00",
+    "invocation_id": "bbb1e43318d046b78321ba664f572e16",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0003182440996170044,
-        "overview": 0.0008922368288040161,
-        "data_volume": 0.0015081018209457397,
-        "study_overview": 0.5618058443069458,
-        "sensor3d": 0.0003457367420196533,
-        "events": 0.012271001935005188,
-        "evoked": 7.867813110351562e-06,
-        "decoding": 4.649162292480469e-06,
-        "drop_grid": 4.5299530029296875e-06,
-        "encoding": 4.172325134277344e-06,
-        "connectivity": 6.631016731262207e-06,
-        "config": 0.01347506046295166,
-        "runtime": 0.00030131638050079346
+        "verdict": 0.00027695298194885254,
+        "overview": 0.045304492115974426,
+        "data_volume": 0.11331035196781158,
+        "study_overview": 11.947173327207565,
+        "sensor3d": 0.0005381554365158081,
+        "events": 0.02479960024356842,
+        "evoked": 8.910894393920898e-06,
+        "decoding": 5.453824996948242e-06,
+        "drop_grid": 1.6167759895324707e-05,
+        "encoding": 8.746981620788574e-06,
+        "connectivity": 6.496906280517578e-06,
+        "config": 0.3047710657119751,
+        "runtime": 0.00028586387634277344
       },
       "slurm_jobs": {},
       "slurm_queue": {},
       "subject_compute": {},
       "extractor_prepare": {},
-      "cluster": "auto",
+      "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-17T15:19:43+00:00",
+      "recorded_at": "2026-12-21T00:03:29+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
         "tier": "light",
-        "cluster": "auto",
-        "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
+        "cluster": "inline",
+        "analysis": "5f387754030153f9cb2b7c9d1006b03382c56036525643bbcb6f3782f405785e"
       },
-      "total_s": 0.957407534122467,
-      "accounted_s": 0.852278009057045,
-      "overhead_s": 0.10512952506542206,
+      "total_s": 31.672814801335335,
+      "accounted_s": 24.92655672132969,
+      "overhead_s": 6.746258080005646,
       "phases": {
-        "events loading (Study.run)": 0.15356124937534332,
-        "events url map": 0.01762208342552185,
-        "figures build": 0.001769915223121643,
-        "verdict": 0.00019794702529907227,
-        "report + figures": 0.6791268140077591
+        "events loading (Study.run)": 6.104044407606125,
+        "events url map": 0.03948220610618591,
+        "figures build": 0.0016395002603530884,
+        "verdict": 0.018641263246536255,
+        "report + figures": 18.76274934411049
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T151943Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261221T000329Z_validation.single.html"
   },
   "failures": []
 }

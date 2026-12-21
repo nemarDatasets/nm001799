@@ -1,0 +1,19 @@
+{
+    "TaskName": "gonogo",
+    "Manufacturer": "Brain Products",
+    "PowerLineFrequency": "n/a",
+    "SamplingFrequency": 512.0,
+    "SoftwareFilters": "n/a",
+    "RecordingDuration": 899.998046875,
+    "RecordingType": "continuous",
+    "EEGReference": "n/a",
+    "EEGGround": "n/a",
+    "EEGPlacementScheme": "n/a",
+    "EEGChannelCount": 47,
+    "EOGChannelCount": 0,
+    "ECGChannelCount": 0,
+    "EMGChannelCount": 0,
+    "MiscChannelCount": 0,
+    "TriggerChannelCount": 1,
+    "TaskDescription": "Smoking-related visual Go/NoGo task (two 240-trial blocks of smoking and neutral picture cues; ~24% NoGo trials and ~76% Go trials; 200 ms cue presentation, 1000 ms response window, 1000-1500 ms inter-trial interval; Andreu et al., PLOS ONE 2018, doi:10.1371/journal.pone.0191661). Trigger codes recorded on the BioSemi Status channel are extracted into *_events.tsv."
+}

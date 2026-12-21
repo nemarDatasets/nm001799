@@ -1,8 +1,8 @@
 {
   "Name": "Data from \"Effects of a brief mindfulness-meditation intervention on neural measures of response inhibition in cigarette smokers\", Plos One 2017",
-  "BIDSVersion": "1.9.0",
+  "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "License": "CC-BY-4.0",
   "Authors": [
     "Andreu, Catherine Iris",
@@ -16,7 +16,12 @@
       "Version": "1"
     }
   ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0191661",
+    "https://doi.org/10.5281/zenodo.1044036"
+  ],
+  "HowToAcknowledge": "Please cite the original Zenodo release (doi:10.5281/zenodo.1044036) and the associated PLOS ONE publication (Andreu et al., 2018, doi:10.1371/journal.pone.0191661).",
   "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+    "The local ethics committee approved the protocol of the study (number 2015–7) and participants provided written informed consent."
   ]
 }
