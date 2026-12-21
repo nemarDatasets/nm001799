@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from \"Effects of a brief mindfulness-meditation intervention on neural measures of response inhibition in cigarette smokers\", Plos One 2017",
-  "description": "Raw BIDS-formatted EEG dataset from 50 cigarette smokers performing a smoking-related Go/NoGo response inhibition task, accompanying a study of a brief mindfulness-meditation intervention. Continuous BrainVision recordings (512 Hz, 32 scalp EEG channels plus external physiological channels) are provided with extracted trigger events for Go and NoGo stimuli and responses.",
-  "methods_description": "EEG was recorded with a BioSemi system at 512 Hz, using 32 scalp channels plus external and physiological channels. Participants completed a Go/NoGo task in 2 blocks of 240 trials with smoking and neutral picture cues (about 24% NoGo, 76% Go). Each cue lasted 200 ms, followed by a 1000 ms response window and a 1000-1500 ms inter-trial interval.",
+  "description": "EEG recordings from 50 cigarette smokers performing a smoking-related Go/NoGo response inhibition task, collected to study the effects of a brief mindfulness-meditation intervention on neural measures of response inhibition. The task used smoking and neutral picture cues across two blocks of 240 trials. Data are provided in BIDS format as continuous 512 Hz BioSemi recordings with 32 scalp EEG channels plus external physiological channels, along with extracted event markers.",
+  "methods_description": "Continuous BioSemi EEG was recorded at 512 Hz from 32 scalp channels plus external and physiological channels. Participants completed a Go/NoGo task with 2 blocks of 240 trials, using smoking and neutral picture cues, about 24% NoGo and 76% Go trials, a 200 ms cue, a 1000 ms response window, and a 1000-1500 ms inter-trial interval.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -76,5 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "7336f4aedaad50221cf9757675224c6cd95b3372d2f35db27aa765ec2a306a27"
+  "source_hash": "43673ef55063d553f72cb66be81f8d2e719de2c8ca5ccc0f969345b6cd6a68ad"
 }
