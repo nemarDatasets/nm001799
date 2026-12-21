@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from \"Effects of a brief mindfulness-meditation intervention on neural measures of response inhibition in cigarette smokers\", Plos One 2017",
-  "description": "Raw BIDS-formatted EEG dataset from 50 cigarette smokers performing a smoking-related Go/NoGo response inhibition task, collected to examine the effects of a brief mindfulness-meditation intervention on neural measures of response inhibition. Recordings were acquired with a BioSemi system at 512 Hz with 32 scalp EEG channels plus external physiological channels. Event files document Go/NoGo stimulus onsets and response markers.",
+  "description": "Raw BIDS-formatted EEG dataset from 50 cigarette smokers performing a smoking-related Go/NoGo response inhibition task, accompanying a study of a brief mindfulness-meditation intervention. Continuous BrainVision recordings (512 Hz, 32 scalp EEG channels plus external physiological channels) are provided with extracted trigger events for Go and NoGo stimuli and responses.",
+  "methods_description": "EEG was recorded with a BioSemi system at 512 Hz, using 32 scalp channels plus external and physiological channels. Participants completed a Go/NoGo task in 2 blocks of 240 trials with smoking and neutral picture cues (about 24% NoGo, 76% Go). Each cue lasted 200 ms, followed by a 1000 ms response window and a 1000-1500 ms inter-trial interval.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,21 +19,21 @@
       "term": "EEG"
     },
     {
-      "term": "mindfulness meditation"
+      "term": "Go/NoGo"
     },
     {
       "term": "response inhibition"
     },
     {
-      "term": "Go/NoGo task"
+      "term": "mindfulness meditation"
     },
     {
-      "term": "smoking"
-    },
-    {
-      "term": "Mindfulness",
+      "term": "Smoking",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D064866"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012907"
+    },
+    {
+      "term": "cue reactivity"
     }
   ],
   "related_identifiers": [
@@ -75,6 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "Continuous BrainVision EEG was recorded at 512 Hz with 32 scalp channels and 15 external/physiological channels plus a trigger channel. The Go/NoGo task had 2 blocks of 240 trials with smoking and neutral picture cues (about 24% NoGo, 76% Go), a 200 ms cue, a 1000 ms response window, and a 1000-1500 ms inter-trial interval. BioSemi Status triggers were extracted into BIDS events files.",
-  "source_hash": "3d999ebf090e86fbd38cfa295bf80b06eb53a1781f9bff07863750757fb3ebbd"
+  "source_hash": "7336f4aedaad50221cf9757675224c6cd95b3372d2f35db27aa765ec2a306a27"
 }
