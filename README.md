@@ -2,7 +2,7 @@
 
 This raw BIDS dataset contains exactly **50 participants** (`sub-001`..`sub-050`), **0 sessions**, and **50 continuous BrainVision EEG recordings** (`task-gonogo`, `run-01`) totaling **12.6192 hours**. Recordings use a **512 Hz** sampling frequency and have **48 channels per recording**: **32 scalp EEG** channels, **15 external/physiological EEG-typed** channels (`EXG1`..`EXG8`, `GSR1`, `GSR2`, `Erg1`, `Erg2`, `Resp`, `Plet`, `Temp`), and **1 `Status` TRIG** trigger channel.
 
-## Task cure
+## Task and events
 
 To address the 2026-12-18 denial, recordings were relabeled from `task-rest` to `task-gonogo` to match the smoking-related Go/NoGo protocol in doi:10.1371/journal.pone.0191661: 2 blocks of 240 trials featuring smoking and neutral picture cues, approximately 24% NoGo and 76% Go trials, a 200 ms cue, a 1000 ms response window, and a 1000-1500 ms inter-trial interval. All 50 recordings represent the 50-participant release from Zenodo doi:10.5281/zenodo.1044036.
 
