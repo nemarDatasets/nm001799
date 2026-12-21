@@ -1,3 +1,6 @@
+1.0.2	2026-12-21
+  - Removed internal SLURM fields/strings from derivatives/neuralreport/summary.json and report.html.
+
 1.0.1	2026-12-20
   - Relabeled task-rest to task-gonogo across the 50 recordings and metadata to match the smoking-related Go/NoGo protocol.
   - Extracted BioSemi Status trigger events into each *_events.tsv and task-gonogo_events.json.
