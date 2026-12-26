@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001799-blue)](https://doi.org/10.82901/nemar.nm001799)
+
 # Data from "Effects of a brief mindfulness-meditation intervention on neural measures of response inhibition in cigarette smokers", Plos One 2017
 
 This raw BIDS dataset contains exactly **50 participants** (`sub-001`..`sub-050`), **0 sessions**, and **50 continuous BrainVision EEG recordings** (`task-gonogo`, `run-01`) totaling **12.6192 hours**. Recordings use a **512 Hz** sampling frequency and have **48 channels per recording**: **32 scalp EEG** channels, **15 external/physiological EEG-typed** channels (`EXG1`..`EXG8`, `GSR1`, `GSR2`, `Erg1`, `Erg2`, `Resp`, `Plet`, `Temp`), and **1 `Status` TRIG** trigger channel.
