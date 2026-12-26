@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from \"Effects of a brief mindfulness-meditation intervention on neural measures of response inhibition in cigarette smokers\", Plos One 2017",
-  "description": "EEG recordings from 50 cigarette smokers performing a smoking-related Go/NoGo response inhibition task, collected to study the effects of a brief mindfulness-meditation intervention on neural measures of response inhibition. The task used smoking and neutral picture cues across two blocks of 240 trials. Data are provided in BIDS format as continuous 512 Hz BioSemi recordings with 32 scalp EEG channels plus external physiological channels, along with extracted event markers.",
-  "methods_description": "Continuous BioSemi EEG was recorded at 512 Hz from 32 scalp channels plus external and physiological channels. Participants completed a Go/NoGo task with 2 blocks of 240 trials, using smoking and neutral picture cues, about 24% NoGo and 76% Go trials, a 200 ms cue, a 1000 ms response window, and a 1000-1500 ms inter-trial interval.",
+  "description": "This dataset contains continuous BrainVision EEG recordings from 50 cigarette smokers performing a smoking-related Go/NoGo task, collected to study the effects of a brief mindfulness-meditation intervention on neural measures of response inhibition. Recordings were sampled at 512 Hz with 32 scalp EEG channels plus external physiological channels, and include extracted event markers for Go and NoGo stimuli and responses. The data are organized in BIDS format and derive from the original Zenodo release accompanying the PLOS ONE publication.",
+  "methods_description": "EEG was recorded with a BioSemi system at 512 Hz using 32 scalp channels plus external and physiological channels (EXG, GSR, respiration, plethysmograph, temperature). Participants completed a Go/NoGo task of 2 blocks of 240 trials with smoking and neutral picture cues, about 24% NoGo and 76% Go trials, a 200 ms cue, a 1000 ms response window, and a 1000-1500 ms inter-trial interval.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,13 +19,15 @@
       "term": "EEG"
     },
     {
-      "term": "Go/NoGo"
+      "term": "Mindfulness",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D064866"
     },
     {
       "term": "response inhibition"
     },
     {
-      "term": "mindfulness meditation"
+      "term": "Go/NoGo task"
     },
     {
       "term": "Smoking",
@@ -33,7 +35,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012907"
     },
     {
-      "term": "cue reactivity"
+      "term": "meditation"
     }
   ],
   "related_identifiers": [
@@ -64,7 +66,7 @@
     "eeg"
   ],
   "sizes": [
-    "4.16 GB (153 files)"
+    "4.16 GB (102 files)"
   ],
   "formats": [
     ".eeg",
@@ -76,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "43673ef55063d553f72cb66be81f8d2e719de2c8ca5ccc0f969345b6cd6a68ad"
+  "source_hash": "5ee4014da295a46f645b5927479136b7c124a34502d4d2a30c58a37b82bc8a12"
 }
