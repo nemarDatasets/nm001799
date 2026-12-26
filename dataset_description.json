@@ -23,5 +23,6 @@
   "HowToAcknowledge": "Please cite the original Zenodo release (doi:10.5281/zenodo.1044036) and the associated PLOS ONE publication (Andreu et al., 2018, doi:10.1371/journal.pone.0191661).",
   "EthicsApprovals": [
     "The local ethics committee approved the protocol of the study (number 2015–7) and participants provided written informed consent."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001799"
 }
